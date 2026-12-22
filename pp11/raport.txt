@@ -1,0 +1,4 @@
+Liczba pomiarow: 4
+Srednia: 36.88
+Minimum: 36.50
+Maksimum: 37.20
